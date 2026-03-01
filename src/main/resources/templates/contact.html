@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Test-CICD2 - Contact</title>
+  <link rel="stylesheet" href="/css/style.css"/>
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">Test-CICD2</div>
+  <nav class="nav">
+    <a href="/">Home</a>
+    <a href="/about">About</a>
+    <a class="active" href="/contact">Contact</a>
+  </nav>
+</header>
+
+<main class="container">
+  <section class="card">
+    <h1>Contact</h1>
+    <p>Demo form (no backend submit yet):</p>
+
+    <form class="form" onsubmit="return false;">
+      <label>Name</label>
+      <input type="text" placeholder="Your name"/>
+
+      <label>Email</label>
+      <input type="email" placeholder="you@example.com"/>
+
+      <label>Message</label>
+      <textarea rows="4" placeholder="Write something..."></textarea>
+
+      <button class="btn" type="submit">Send</button>
+    </form>
+
+    <p class="hint">Tip: later we can add POST handler to save messages.</p>
+  </section>
+</main>
+</body>
+</html>
